@@ -2,9 +2,15 @@
 <opml version="2.0">
   <head>
     <title>RSS Research Feeds</title>
-    <dateCreated>Wed, 03 Jun 2026 08:20:07 +0000</dateCreated>
+    <dateCreated>Fri, 01 Jan 2027 17:35:46 +0000</dateCreated>
   </head>
   <body>
-    <outline type="rss" text="My Research Feed" title="My Research Feed" xmlUrl="https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml" htmlUrl="https://Jn-Huang.github.io/cc-deepfeed" />
+    <outline text="Lab Watch" title="Lab Watch">
+      <outline type="rss" text="Lab Watch (All)" title="Lab Watch (All)" xmlUrl="https://jn-huang.github.io/cc-deepfeed/lab-watch.xml" htmlUrl="https://jn-huang.github.io/cc-deepfeed" />
+      <outline type="rss" text="OpenAI" title="OpenAI" xmlUrl="https://jn-huang.github.io/cc-deepfeed/lab-watch-openai-blog.xml" htmlUrl="https://jn-huang.github.io/cc-deepfeed" />
+      <outline type="rss" text="Anthropic" title="Anthropic" xmlUrl="https://jn-huang.github.io/cc-deepfeed/lab-watch-anthropic-blog.xml" htmlUrl="https://jn-huang.github.io/cc-deepfeed" />
+      <outline type="rss" text="ByteDance Seed" title="ByteDance Seed" xmlUrl="https://jn-huang.github.io/cc-deepfeed/lab-watch-bytedance-seed.xml" htmlUrl="https://jn-huang.github.io/cc-deepfeed" />
+    </outline>
+    <outline type="rss" text="Jn-Huang's Daily Briefings" title="Jn-Huang's Daily Briefings" xmlUrl="https://jn-huang.github.io/cc-deepfeed/daily-briefings.xml" htmlUrl="https://jn-huang.github.io/cc-deepfeed" />
   </body>
 </opml>
