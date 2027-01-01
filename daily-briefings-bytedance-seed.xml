@@ -3,10 +3,10 @@
   <channel>
     <title>ByteDance Seed</title>
     <description>Per-topic feed: ByteDance Seed</description>
-    <link>https://jn-huang.github.io/cc-deepfeed/lab-watch-bytedance-seed.xml</link>
-    <lastBuildDate>Fri, 01 Jan 2027 17:35:41 +0000</lastBuildDate>
+    <link>https://jn-huang.github.io/cc-deepfeed/daily-briefings-bytedance-seed.xml</link>
+    <lastBuildDate>Fri, 01 Jan 2027 17:39:23 +0000</lastBuildDate>
     <generator>cc-deepfeed</generator>
-    <ns0:link rel="self" href="https://jn-huang.github.io/cc-deepfeed/lab-watch-bytedance-seed.xml" type="application/rss+xml" />
+    <ns0:link rel="self" href="https://jn-huang.github.io/cc-deepfeed/daily-briefings-bytedance-seed.xml" type="application/rss+xml" />
     <item>
       <title>Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity</title>
       <description>&lt;p&gt;We present Seed2.0, a model series that takes a meaningful step toward solving complex, real-world tasks. Our approach begins with identifying users&amp;#x27; genuine needs and constructing a reliable, forward-looking evaluation system by selecting and abstracting benchmarks grounded in these needs and in realistic, complex scenarios. Guided by this evaluation system, Seed2.0 targets two persistent challenges, long-tail knowledge and complex instruction following, substantially improving the model&amp;#x27;s reliability on intricate, long-horizon tasks. Beyond these, Seed2.0 delivers world-leading reasoning intelligence, visual understanding, and search capabilities that address the most common needs of a broad user base. Through extensive real-world use cases documented in this model card, we demonstrate that Seed2.0 begins to exhibit the ability to handle initial complex real-world tasks, delivering greater value to hundreds of millions of users.&lt;/p&gt;
@@ -17,7 +17,8 @@
   &lt;li&gt;&lt;a href="https://arxiv.org/abs/2607.00248"&gt;https://arxiv.org/abs/2607.00248&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">9ab162af-aca4-5fd0-a961-3d6afc2322b5</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:41 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
+      <articleDate>2026-06-30</articleDate>
       <category>bytedance-seed</category>
       <link>https://arxiv.org/abs/2607.00248</link>
       <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />
@@ -32,7 +33,8 @@
   &lt;li&gt;&lt;a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf"&gt;https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">77f5b085-e84e-5894-8961-fbe7f0a9964f</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:41 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
+      <articleDate>2026-10-24</articleDate>
       <category>bytedance-seed</category>
       <link>https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf</link>
     </item>
@@ -46,7 +48,8 @@
   &lt;li&gt;&lt;a href="https://arxiv.org/abs/2603.20633"&gt;https://arxiv.org/abs/2603.20633&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">9e7512c5-b01b-53ab-bd96-f7fdccf27a19</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:41 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
+      <articleDate>2026-03-21</articleDate>
       <category>bytedance-seed</category>
       <link>https://arxiv.org/abs/2603.20633</link>
       <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />

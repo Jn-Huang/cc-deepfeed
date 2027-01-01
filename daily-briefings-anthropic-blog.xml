@@ -3,10 +3,10 @@
   <channel>
     <title>Anthropic</title>
     <description>Per-topic feed: Anthropic</description>
-    <link>https://jn-huang.github.io/cc-deepfeed/lab-watch-anthropic-blog.xml</link>
-    <lastBuildDate>Fri, 01 Jan 2027 17:35:37 +0000</lastBuildDate>
+    <link>https://jn-huang.github.io/cc-deepfeed/daily-briefings-anthropic-blog.xml</link>
+    <lastBuildDate>Fri, 01 Jan 2027 17:39:17 +0000</lastBuildDate>
     <generator>cc-deepfeed</generator>
-    <ns0:link rel="self" href="https://jn-huang.github.io/cc-deepfeed/lab-watch-anthropic-blog.xml" type="application/rss+xml" />
+    <ns0:link rel="self" href="https://jn-huang.github.io/cc-deepfeed/daily-briefings-anthropic-blog.xml" type="application/rss+xml" />
     <item>
       <title>[Research] How AI is changing AI research</title>
       <description>&lt;p&gt;We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.&lt;/p&gt;
@@ -17,7 +17,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/research/ai-changing-ai-research"&gt;https://www.anthropic.com/research/ai-changing-ai-research&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">f33d4df5-6517-53ac-969f-9c5574f00aac</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
       <enclosure url="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" type="image/jpeg" length="0" />
@@ -32,7 +33,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/research/aligning-claude"&gt;https://www.anthropic.com/research/aligning-claude&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">4f7fdf5b-33c7-55e9-88f9-f7ad8e6e21c0</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/research/aligning-claude</link>
       <enclosure url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" type="image/jpeg" length="0" />
@@ -47,7 +49,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/research/oss-scanner-dec-2026"&gt;https://www.anthropic.com/research/oss-scanner-dec-2026&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">04cb0bf3-ed88-5a98-be1c-20a997764b45</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
+      <articleDate>2026-12-22</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
       <enclosure url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" type="image/jpeg" length="0" />
@@ -62,7 +65,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/research/will-claude-discover-dark-matter"&gt;https://www.anthropic.com/research/will-claude-discover-dark-matter&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">61a9a2e2-f3ee-57ff-a73a-d1102ecdcff2</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
+      <articleDate>2026-12-22</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
       <enclosure url="https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg" type="image/jpeg" length="0" />
@@ -77,7 +81,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/research/tools-for-a-golden-library"&gt;https://www.anthropic.com/research/tools-for-a-golden-library&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">9ff0c776-cb1d-5f3c-b8d3-e44ae69e7efa</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
+      <articleDate>2026-12-23</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
       <enclosure url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
@@ -92,7 +97,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">09589e5f-07ed-521a-89eb-d755de76c98a</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:37 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
+      <articleDate>2026-12-18</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
       <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
@@ -107,7 +113,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/news/piloting-a-speed-limit"&gt;https://www.anthropic.com/news/piloting-a-speed-limit&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">61c1f27c-2f0b-51c8-9654-a2952fbabd9e</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:37 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
       <enclosure url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" type="image/jpeg" length="0" />
@@ -122,7 +129,8 @@
   &lt;li&gt;&lt;a href="https://www.anthropic.com/news/updating-claudes-constitution"&gt;https://www.anthropic.com/news/updating-claudes-constitution&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">effcf2d3-7f9e-5d03-9f4b-ff4ce79dfafb</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:37 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
       <category>anthropic-blog</category>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <enclosure url="https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg" type="image/jpeg" length="0" />
