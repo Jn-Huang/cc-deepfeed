@@ -930,7 +930,7 @@ def generate_index_html(config, base_url):
             article_date = article_date_el.text if article_date_el is not None else ""
             group_el = item.find("groupTag")
             group = group_el.text if group_el is not None else ""
-            text = _re.sub(r'<[^>]+>', ' ', desc).strip()
+            text = html.unescape(_re.sub(r'<[^>]+>', ' ', desc)).strip()
             text = _re.sub(r'\s+', ' ', text)
             snippet = text[:250].rsplit(" ", 1)[0] + "..." if len(text) > 250 else text
             all_entries.append({
