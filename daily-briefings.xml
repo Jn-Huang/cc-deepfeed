@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>My Research Feed</title>
     <description>Deep research briefings powered by Claude</description>
     <link>https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml</link>
     <lastBuildDate>Fri, 01 Jan 2027 17:39:23 +0000</lastBuildDate>
     <generator>cc-deepfeed</generator>
-    <ns0:link rel="self" href="https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml" type="application/rss+xml" />
+    <atom:link rel="self" href="https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml" type="application/rss+xml" />
     <item>
       <title>Google ships Gemini 3.5 Flash at I/O May 19: Terminal-Bench 2.1 76.2%, MCP Atlas 83.6%, 4x faster than peers, Pro version arrives next month</title>
       <description>&lt;p&gt;Google opened Google I/O 2026 on May 19 with &lt;strong&gt;Gemini 3.5 Flash&lt;/strong&gt;, the first model in the new 3.5 family. It posts &lt;strong&gt;Terminal-Bench 2.1 at 76.2%&lt;/strong&gt; (versus Anthropic Opus 4.7's prior 73-ish bracket), &lt;strong&gt;MCP Atlas at 83.6%&lt;/strong&gt; (the new agent-tooling benchmark), and &lt;strong&gt;1656 Elo on GDPval-AA&lt;/strong&gt; — knocking on the door of full Pro-class scores while running at roughly &lt;strong&gt;4x the output-tokens-per-second of competing frontier models&lt;/strong&gt;. Google calls this 'frontier intelligence at exceptional speed,' which is marketing for: Flash is now fast enough that Pro becomes a deliberate latency-vs-quality choice, not a default.&lt;/p&gt;
@@ -719,38 +719,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>[Startup] Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-      <description>&lt;p&gt;GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/business/customer-stories/qodo"&gt;https://openai.com/business/customer-stories/qodo&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">3980522f-06bc-564e-a1d9-f7f6bddaf189</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:04 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Product] Market beyond your means</title>
-      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/market-beyond-your-means"&gt;https://openai.com/index/market-beyond-your-means&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">2755a999-a3d6-55c9-a98b-a2bc1f56ffdc</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:05 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
       <description>&lt;p&gt;Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
@@ -831,54 +799,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>[Startup] Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
-      <description>&lt;p&gt;With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"&gt;https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">de6d985b-a2e9-5096-b5e7-e57141539e72</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:08 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Product] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-      <description>&lt;p&gt;Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-2-cyber"&gt;https://openai.com/index/introducing-gpt-6-2-cyber&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">16b181ff-c57b-5593-b01d-6e45fa5c05b7</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:09 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Product] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-      <description>&lt;p&gt;Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/chatgpt-financial-services-updates"&gt;https://openai.com/index/chatgpt-financial-services-updates&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">bcd2d036-57f1-507d-8458-bb07ddbd096b</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:09 +0000</pubDate>
-      <articleDate>2026-12-22</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>[Safety and Alignment] An update on OpenAI’s approach to safety cases</title>
       <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
@@ -893,22 +813,6 @@
       <category>openai-blog</category>
       <link>https://openai.com/index/openai-safety-cases-update</link>
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Company] Opening an OpenAI Office in Canada</title>
-      <description>&lt;p&gt;OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/opening-an-openai-office-in-canada"&gt;https://openai.com/index/opening-an-openai-office-in-canada&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">dd4ddd66-f6c9-5d6d-a8ae-db1a4552eeef</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:10 +0000</pubDate>
-      <articleDate>2026-12-22</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>[Research] Animating worlds</title>
