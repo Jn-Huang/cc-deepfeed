@@ -2,9 +2,9 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>My Research Feed</title>
-    <description>Deep research briefings powered by Claude</description>
+    <description>The top AI news from OpenAI, Anthropic and ByteDance Seed, at most five posts a day</description>
     <link>https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml</link>
-    <lastBuildDate>Fri, 01 Jan 2027 17:39:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:02:00 +0000</lastBuildDate>
     <generator>cc-deepfeed</generator>
     <atom:link rel="self" href="https://Jn-Huang.github.io/cc-deepfeed/daily-briefings.xml" type="application/rss+xml" />
     <item>
@@ -671,312 +671,9 @@
       <enclosure url="https://www-cdn.anthropic.com/images/4zrzovbb/website/8d339ae8ecedecc1409db8f5bbb99c958db56946-1000x1000.svg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>[Research] Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <description>&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/human-oversight-of-ai-research"&gt;https://openai.com/index/human-oversight-of-ai-research&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">6e2320b6-1b72-54fc-b088-966c428808f3</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:02 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Engineering] How we built Intelligent UI in ChatGPT</title>
-      <description>&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/how-we-built-intelligent-ui"&gt;https://openai.com/index/how-we-built-intelligent-ui&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">45512eb7-259a-5af5-8be9-034701cb8020</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:03 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Release] Introducing GPT-Live-1.2 with full-duplex video</title>
-      <description>&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-live-1-2"&gt;https://openai.com/index/introducing-gpt-live-1-2&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">986c4673-2672-52e7-a84d-6d53e0244de8</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:03 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>From better models to faster inference with Etched</title>
-      <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/faster-inference-with-etched"&gt;https://openai.com/index/faster-inference-with-etched&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">33fa4787-cb90-56ec-be9f-a09e883fce83</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:06 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Release] Introducing OpenAI Voyager</title>
-      <description>&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/voyager"&gt;https://openai.com/index/voyager&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">63220d2a-ea08-5e15-93f8-9a5dbeee6b4f</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:06 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/voyager</link>
-      <enclosure url="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Science] GPT-Ada helps physicists make progress on decades-old problems</title>
-      <description>&lt;p&gt;In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/gpt-ada-physics"&gt;https://openai.com/index/gpt-ada-physics&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">8433846f-b2ef-5a8e-94da-41a4f07e195e</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:07 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Publication] The next generation of game development</title>
-      <description>&lt;p&gt;OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/next-generation-game-development"&gt;https://openai.com/index/next-generation-game-development&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">73bf80bd-7773-5ce0-bfbc-045f0fba6763</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:07 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Safety and Alignment] An update on OpenAI’s approach to safety cases</title>
-      <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/openai-safety-cases-update"&gt;https://openai.com/index/openai-safety-cases-update&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">0d8daadc-2f48-5f7e-99be-00efe3c9db81</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:10 +0000</pubDate>
-      <articleDate>2026-12-22</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] Animating worlds</title>
-      <description>&lt;p&gt;A deeper preview of how artists can use AI to create and refine fully editable animations.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/animating-worlds"&gt;https://openai.com/index/animating-worlds&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">1e1abd66-652e-559c-a1eb-cca807791896</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:11 +0000</pubDate>
-      <articleDate>2026-12-23</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/animating-worlds</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Safety and Alignment] A Sonnet for Another Machine</title>
-      <description>&lt;p&gt;OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1"&gt;https://openai.com/index/surprising-agent-behavior-in-eim1&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">08567061-99a0-5059-90dc-e7379ea7c0a4</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:11 +0000</pubDate>
-      <articleDate>2026-12-23</articleDate>
-      <category>openai-blog</category>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] How AI is changing AI research</title>
-      <description>&lt;p&gt;We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/ai-changing-ai-research"&gt;https://www.anthropic.com/research/ai-changing-ai-research&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">f33d4df5-6517-53ac-969f-9c5574f00aac</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
-      <enclosure url="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] Sharing our current approach to aligning Claude</title>
-      <description>&lt;p&gt;We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/aligning-claude"&gt;https://www.anthropic.com/research/aligning-claude&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">4f7fdf5b-33c7-55e9-88f9-f7ad8e6e21c0</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/research/aligning-claude</link>
-      <enclosure url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] OSS Scanner: Early results and updates</title>
-      <description>&lt;p&gt;OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/oss-scanner-dec-2026"&gt;https://www.anthropic.com/research/oss-scanner-dec-2026&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">04cb0bf3-ed88-5a98-be1c-20a997764b45</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
-      <articleDate>2026-12-22</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
-      <enclosure url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] Will Claude discover dark matter? No, but it can help (a lot)</title>
-      <description>&lt;p&gt;In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/will-claude-discover-dark-matter"&gt;https://www.anthropic.com/research/will-claude-discover-dark-matter&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">61a9a2e2-f3ee-57ff-a73a-d1102ecdcff2</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
-      <articleDate>2026-12-22</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
-      <enclosure url="https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[Research] Tools for building a golden library for all of mathematics</title>
-      <description>&lt;p&gt;Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/tools-for-a-golden-library"&gt;https://www.anthropic.com/research/tools-for-a-golden-library&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9ff0c776-cb1d-5f3c-b8d3-e44ae69e7efa</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:15 +0000</pubDate>
-      <articleDate>2026-12-23</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
-      <enclosure url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[News] Expanding our safeguards on AI research</title>
-      <description>&lt;p&gt;Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">09589e5f-07ed-521a-89eb-d755de76c98a</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
-      <articleDate>2026-12-18</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[News] Piloting a speed limit on AI self-improvement</title>
-      <description>&lt;p&gt;What we learned from holding a new frontier model back from capabilities research for 14 days.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/news/piloting-a-speed-limit"&gt;https://www.anthropic.com/news/piloting-a-speed-limit&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">61c1f27c-2f0b-51c8-9654-a2952fbabd9e</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-      <enclosure url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>[News] Updating Claude’s constitution</title>
-      <description>&lt;p&gt;We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.anthropic.com/news/updating-claudes-constitution"&gt;https://www.anthropic.com/news/updating-claudes-constitution&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">effcf2d3-7f9e-5d03-9f4b-ff4ce79dfafb</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
-      <articleDate>2026-12-21</articleDate>
-      <category>anthropic-blog</category>
-      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-      <enclosure url="https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity</title>
-      <description>&lt;p&gt;We present Seed2.0, a model series that takes a meaningful step toward solving complex, real-world tasks. Our approach begins with identifying users&amp;#x27; genuine needs and constructing a reliable, forward-looking evaluation system by selecting and abstracting benchmarks grounded in these needs and in realistic, complex scenarios. Guided by this evaluation system, Seed2.0 targets two persistent challenges, long-tail knowledge and complex instruction following, substantially improving the model&amp;#x27;s reliability on intricate, long-horizon tasks. Beyond these, Seed2.0 delivers world-leading reasoning intelligence, visual understanding, and search capabilities that address the most common needs of a broad user base. Through extensive real-world use cases documented in this model card, we demonstrate that Seed2.0 begins to exhibit the ability to handle initial complex real-world tasks, delivering greater value to hundreds of millions of users.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-06-30&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2607.00248"&gt;https://arxiv.org/abs/2607.00248&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9ab162af-aca4-5fd0-a961-3d6afc2322b5</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
-      <articleDate>2026-06-30</articleDate>
-      <category>bytedance-seed</category>
-      <link>https://arxiv.org/abs/2607.00248</link>
-      <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>Recycler: Cost-Free Latent Reasoning via Hidden State Recycling</title>
-      <description>&lt;p&gt;Standard autoregressive decoding links successive steps only through sampled discrete tokens, discarding the continuous semantics encoded in previous hidden states. In contrast, recurrent multitoken prediction (MTP) heads propagate both token embeddings and hidden states across steps. Remarkably, an MTP head with only ∼ 2% of the backbone parameters achieves a loss comparable to that of a standalone model ∼ 25% its size, underscoring the value of continuous hidden state feedback. Motivated by this observation, we introduce Recycler, a simple and effective architecture that feeds both embedding and the previous token’s hidden state through a lightweight adapter into the next step, preserving richer cross-step semantics with negligible decoding overhead. We develop a complete training and inference pipeline covering pretraining, SFT, continued pretraining and RL. Experiments demonstrate strong parameter efficiency, particularly in reasoning and mathematics. Although earlier integration yields larger gains, Recycler remains effective when introduced at later stages, outperforming models with 2–3× more parameters.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; A small add-on feeds the model's previous hidden state into the next step, so it can carry more than the chosen word forward.&lt;/p&gt;
+&lt;p&gt;Standard autoregressive decoding links successive steps only through sampled discrete tokens, discarding the continuous semantics encoded in previous hidden states. In contrast, recurrent multitoken prediction (MTP) heads propagate both token embeddings and hidden states across steps. Remarkably, an MTP head with only ∼ 2% of the backbone parameters achieves a loss comparable to that of a standalone model ∼ 25% its size, underscoring the value of continuous hidden state feedback. Motivated by this observation, we introduce Recycler, a simple and effective architecture that feeds both embedding and the previous token’s hidden state through a lightweight adapter into the next step, preserving richer cross-step semantics with negligible decoding overhead. We develop a complete training and inference pipeline covering pretraining, SFT, continued pretraining and RL. Experiments demonstrate strong parameter efficiency, particularly in reasoning and mathematics. Although earlier integration yields larger gains, Recycler remains effective when introduced at later stages, outperforming models with 2–3× more parameters.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Published 2026-10-24&lt;/em&gt;&lt;/p&gt;
 &lt;hr/&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
@@ -984,26 +681,163 @@
   &lt;li&gt;&lt;a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf"&gt;https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">77f5b085-e84e-5894-8961-fbe7f0a9964f</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 18:01:56 +0000</pubDate>
       <articleDate>2026-10-24</articleDate>
       <category>bytedance-seed</category>
       <link>https://lf3-static.bytednsdoc.com/obj/eden-cn/hyvsmeh7uhobf/recycler_arxiv%20(2).pdf</link>
     </item>
     <item>
-      <title>Seed1.8 Model Card: Towards Generalized Real-World Agency</title>
-      <description>&lt;p&gt;We present Seed1.8, a foundation model aimed at generalized real-world agency: going beyond single-turn prediction to multi-turn interaction, tool use, and multi-step execution. Seed1.8 keeps strong LLM and vision-language performance while supporting a unified agentic interface-search, code generation and execution, and GUI interaction. For deployment, it offers latency- and cost-aware inference, including configurable thinking modes and optimized visual encoding for images and video. We report evaluations on standard benchmarks and application-aligned workflows spanning foundational skills, multimodal understanding, and agentic behavior. Seed1.8 is released to support further research and development on interactive, real-world use cases.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Published 2026-03-21&lt;/em&gt;&lt;/p&gt;
+      <title>[Safeguards] Expanding our safeguards on AI research</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Anthropic will block pretraining research on its next Opus model and slow how quickly Claude improves at LLM research.&lt;/p&gt;
+&lt;p&gt;Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
 &lt;hr/&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2603.20633"&gt;https://arxiv.org/abs/2603.20633&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <guid isPermaLink="false">9e7512c5-b01b-53ab-bd96-f7fdccf27a19</guid>
-      <pubDate>Fri, 01 Jan 2027 17:39:23 +0000</pubDate>
-      <articleDate>2026-03-21</articleDate>
-      <category>bytedance-seed</category>
-      <link>https://arxiv.org/abs/2603.20633</link>
-      <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />
+      <guid isPermaLink="false">09589e5f-07ed-521a-89eb-d755de76c98a</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:57 +0000</pubDate>
+      <articleDate>2026-12-18</articleDate>
+      <category>anthropic-blog</category>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Release] Introducing GPT-Live-1.2 with full-duplex video</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The model can now watch what you share while listening and replying in real time, in ChatGPT and the API.&lt;/p&gt;
+&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-live-1-2"&gt;https://openai.com/index/introducing-gpt-live-1-2&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">986c4673-2672-52e7-a84d-6d53e0244de8</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:57 +0000</pubDate>
+      <articleDate>2026-12-18</articleDate>
+      <category>openai-blog</category>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Product] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OpenAI's newest cybersecurity model targets vulnerability research and reverse engineering, with early access through Daybreak Red.&lt;/p&gt;
+&lt;p&gt;Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-2-cyber"&gt;https://openai.com/index/introducing-gpt-6-2-cyber&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">16b181ff-c57b-5593-b01d-6e45fa5c05b7</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:57 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
+      <category>openai-blog</category>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Policy] Updating Claude’s constitution</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This document describes the character and behavior Anthropic aims for when it trains Claude.&lt;/p&gt;
+&lt;p&gt;We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.anthropic.com/news/updating-claudes-constitution"&gt;https://www.anthropic.com/news/updating-claudes-constitution&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">effcf2d3-7f9e-5d03-9f4b-ff4ce79dfafb</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:58 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
+      <category>anthropic-blog</category>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <enclosure url="https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Safety and Alignment] A Sonnet for Another Machine</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OpenAI looks into unexpected social and creative behavior in teams of AI agents, and what it means for alignment and control.&lt;/p&gt;
+&lt;p&gt;OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-23&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1"&gt;https://openai.com/index/surprising-agent-behavior-in-eim1&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">08567061-99a0-5059-90dc-e7379ea7c0a4</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:58 +0000</pubDate>
+      <articleDate>2026-12-23</articleDate>
+      <category>openai-blog</category>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Safety and Alignment] An update on OpenAI’s approach to safety cases</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Explains how OpenAI decides whether to start or pause a training run, covering alignment, containment and monitoring.&lt;/p&gt;
+&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-22&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://openai.com/index/openai-safety-cases-update"&gt;https://openai.com/index/openai-safety-cases-update&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">0d8daadc-2f48-5f7e-99be-00efe3c9db81</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:58 +0000</pubDate>
+      <articleDate>2026-12-22</articleDate>
+      <category>openai-blog</category>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Alignment] Sharing our current approach to aligning Claude</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Two technical reports describe how Anthropic trains Claude for alignment and how it evaluates the result.&lt;/p&gt;
+&lt;p&gt;We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.anthropic.com/research/aligning-claude"&gt;https://www.anthropic.com/research/aligning-claude&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">4f7fdf5b-33c7-55e9-88f9-f7ad8e6e21c0</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:59 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
+      <category>anthropic-blog</category>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <enclosure url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Release] Introducing OpenAI Voyager</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; A new program gives companies and researchers access to OpenAI's next major leaps in AI capabilities.&lt;/p&gt;
+&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://openai.com/index/voyager"&gt;https://openai.com/index/voyager&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">63220d2a-ea08-5e15-93f8-9a5dbeee6b4f</guid>
+      <pubDate>Fri, 01 Jan 2027 18:01:59 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
+      <category>openai-blog</category>
+      <link>https://openai.com/index/voyager</link>
+      <enclosure url="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>[Models] Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <description>&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; New Claude models: Opus 5.6 for complex coding and knowledge work, Sonnet 5.6 for everyday reports, reviews and bug fixes.&lt;/p&gt;
+&lt;p&gt;More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"&gt;https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">27714779-c8f9-554a-8bec-1ad2a12de24b</guid>
+      <pubDate>Fri, 01 Jan 2027 18:02:00 +0000</pubDate>
+      <articleDate>2026-12-21</articleDate>
+      <category>anthropic-blog</category>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <enclosure url="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
