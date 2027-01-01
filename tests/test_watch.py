@@ -45,7 +45,8 @@ class WatchTest(unittest.TestCase):
         return self.web[url]
 
     def watch(self, *srcs, **topic):
-        config = {"topics": [{"id": "t", "sources": list(srcs), **topic}],
+        settings = {"daily_picks": topic.pop("picks")} if "picks" in topic else {}
+        config = {"settings": settings, "topics": [{"id": "t", "name": "T", "sources": list(srcs), **topic}],
                   "feeds": [{"id": "f", "combined_feed": "f", "feed_name": "F", "topics": ["t"]}]}
         with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
             feed.init_feed("F", "", self.dir, "f")
@@ -61,6 +62,53 @@ class WatchTest(unittest.TestCase):
         # Same title at a new URL in the same source is a different post
         self.web["rss"] = rss(("New", "u3", 0), ("Late", "u4", 20), ("Old", "u2", 20), ("Ancient", "u5", 90))
         self.assertEqual(self.watch(src)[1], ["New", "Late", "New"])
+
+    def fake_claude(self, stdout, code=0):
+        path = self.dir / "claude"
+        path.write_text(f"#!/bin/sh\ncat > {self.dir}/prompt\ncat <<'EOF'\n{stdout}\nEOF\nexit {code}\n")
+        path.chmod(0o755)
+        patcher = mock.patch.dict("os.environ", {"CLAUDE_BIN": str(path)})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_daily_picks_are_capped_ranked_and_final(self):
+        self.web["rss"] = rss(*((f"P{n}", f"u{n}", 1) for n in range(6)))
+        ids = [4, 99, 2, 0, 1]
+        self.fake_claude(json.dumps({"structured_output": {"picks": [{"id": i, "why": "w"} for i in ids]}}))
+        args = {"type": "feed", "url": "rss"}, {"limit": 2, "brief": "models only"}
+        self.assertEqual(self.watch(args[0], picks=args[1]), (True, ["P2", "P4"]))  # top pick last = newest
+        self.assertIn("models only", (self.dir / "prompt").read_text())
+        self.assertEqual(self.watch(args[0], picks=args[1]), (True, ["P2", "P4"]))  # the rest don't come back
+
+    def test_failed_picks_add_nothing_and_are_retried(self):
+        src, picks = {"type": "feed", "url": "rss"}, {"brief": "b"}
+        self.web["rss"] = rss(("New", "u1", 1))
+        self.fake_claude('{"is_error": true, "result": "login expired"}', 1)
+        self.assertEqual(self.watch(src, picks=picks), (False, []))
+        self.assertTrue((self.dir / feed.PICKS_FAILED).exists())
+        self.fake_claude('{"structured_output": {"picks": [{"id": 0, "why": "w"}]}}')
+        self.assertEqual(self.watch(src, picks=picks), (True, ["New"]))
+        self.assertFalse((self.dir / feed.PICKS_FAILED).exists())
+
+    def test_bricks_escape_web_text(self):
+        entry = {"title": "[Models] A <b> & c", "category": "t", "link": "https://x.com/?a=1&b=2", "article_date": "2026-12-21", "why": "x < y"}
+        out = feed.render_bricks([entry, entry], [{"id": "t", "name": "T"}])
+        self.assertIn("T &middot; Models &middot; Dec&nbsp;21", out)
+        self.assertIn("A &lt;b&gt; &amp; c", out)
+        self.assertEqual(out.count("x &lt; y"), 1)  # only the big brick explains itself
+
+    def test_anthropic_posts_with_special_addresses(self):
+        def site(*posts):
+            return "<script>self.__next_f.push([1," + json.dumps('x:{"posts":' + json.dumps(list(posts)) + "}") + "])</script>"
+        post = {"publishedOn": str(TODAY), "summary": "$1a", "seoDescription": "Short"}
+        self.web["https://www.anthropic.com/news"] = site(
+            {**post, "title": "Launch", "slug": {"current": "l"}, "linkedUrl": "/claude-x", "newsCategories": ["announcements", "models"]})
+        self.web["https://www.anthropic.com/research"] = site(
+            {**post, "title": "Study", "slug": {"current": "s"}, "cardTeams": [{"title": "Alignment"}]})
+        items = sources.read_source({"type": "anthropic"})
+        self.assertEqual([(i["url"], i["label"], i["summary"]) for i in items], [
+            ("https://www.anthropic.com/claude-x", "Models", "Short"),
+            ("https://www.anthropic.com/research/s", "Alignment", "Short")])
 
     def test_excluded_labels_are_skipped(self):
         self.web["rss"] = rss(("Paper", "u1", 1), ("Ad", "u2", 1)).replace(

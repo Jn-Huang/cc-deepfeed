@@ -18,6 +18,7 @@ settings:
 | `feeds_dir` | no | `./feeds` | Directory for RSS XML output |
 | `state_dir` | no | `./.state` | Directory for per-topic state JSON |
 | `max_entries` | no | `50` | Prune limit per feed XML |
+| `daily_picks` | no | off | Let Claude choose which new items from watched sources to add: `brief` (what you want, required), `limit` (default 5 per run) and `model` (default `opus`). Needs a logged-in `claude`. If it fails, nothing is added and the same items are tried again on the next run |
 | `base_url` | yes | — | Public URL prefix for feed links (e.g., GitHub Pages URL) |
 | `websub_hub` | no | — | WebSub hub URL for instant reader updates. Use `https://pubsubhubbub.appspot.com` for Feedly/Inoreader support |
 
@@ -91,7 +92,7 @@ topics:
 
 | Source field | Required | Description |
 |-------|----------|-------------|
-| `type` | yes | `feed` (RSS, Atom or an arXiv API query), `links` (a sitemap or HTML index page), or `bytedance-seed` (the team's publications page) |
+| `type` | yes | `feed` (RSS, Atom or an arXiv API query), `links` (a sitemap or HTML index page), `anthropic` (its News and Research pages), or `bytedance-seed` (the team's publications page) |
 | `url` | for `feed`, `links` | What to fetch |
 | `match` | for `links` | Regex a link must match. Title, summary and date come from the linked page's meta tags |
 | `label` | no | Shown as `[label]` before the title. Defaults to the RSS item's category |

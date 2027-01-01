@@ -881,6 +881,25 @@ def generate_opml(config, base_url):
     print(f"Generated OPML: {opml_path}")
 
 
+BRICK_COLORS = ["#237841", "#b3401a", "#0055bf", "#7a3e9d", "#8a5a00", "#b0123b"]
+
+
+def render_bricks(entries, topics):
+    """The newest few entries as a wall of Lego-style bricks, one color per topic."""
+    colors = {t["id"]: BRICK_COLORS[n % len(BRICK_COLORS)] for n, t in enumerate(topics)}
+    names = {t["id"]: t.get("name", t["id"]) for t in topics}
+    bricks = []
+    for e in entries:
+        label, title = re.match(r"(?:\[([^\]]+)\] )?(.*)", e["title"], re.S).groups()
+        day = e["article_date"] and datetime.strptime(e["article_date"], "%Y-%m-%d").strftime("%b %-d")
+        meta = " &middot; ".join(html.escape(m).replace(" ", "&nbsp;") for m in (names[e["category"]], label, day) if m)
+        why = f'<span class="brick-why">{html.escape(e["why"])}</span>' if e["why"] and not bricks else ""
+        bricks.append(f'<a class="brick" style="--c:{colors[e["category"]]}" href="{html.escape(e["link"])}" '
+                      f'target="_blank" rel="noopener"><span class="brick-meta">{meta}</span>'
+                      f'<span class="brick-title">{html.escape(title)}</span>{why}</a>')
+    return f'<section class="wall" aria-label="Top news">{"".join(bricks)}</section>' if bricks else ""
+
+
 def generate_index_html(config, base_url):
     """Generate index.html listing all feeds with recent entry previews."""
     import re as _re
@@ -933,8 +952,10 @@ def generate_index_html(config, base_url):
             text = html.unescape(_re.sub(r'<[^>]+>', ' ', desc)).strip()
             text = _re.sub(r'\s+', ' ', text)
             snippet = text[:250].rsplit(" ", 1)[0] + "..." if len(text) > 250 else text
+            why = _re.search(r"<strong>Why it matters:</strong> (.*?)</p>", desc, _re.S)
             all_entries.append({
                 "title": title, "snippet": snippet, "link": link,
+                "why": html.unescape(why[1]) if why else "",
                 "category": category, "pub_date": pub_date, "image": image,
                 "article_date": article_date, "group": group,
             })
@@ -946,7 +967,15 @@ def generate_index_html(config, base_url):
             return parsedate_to_datetime(e["pub_date"])
         except (TypeError, ValueError):
             return _epoch
+    all_entries.reverse()  # so entries added in the same second also end up newest first
     all_entries.sort(key=_key, reverse=True)
+
+    watched = [t for t in topics if t.get("sources")]
+    watched_ids = {t["id"] for t in watched}
+    wall_html = render_bricks([e for e in all_entries if e["category"] in watched_ids and e["link"]][:5], watched)
+    notice_html = ""
+    if (state_dir / PICKS_FAILED).exists():
+        notice_html = '<p class="notice">The last run could not choose new posts, so nothing new was added. It will try again on the next run.</p>'
 
     feed_links = []
     for feed_def in feed_defs:
@@ -1040,7 +1069,21 @@ def generate_index_html(config, base_url):
     .entry h3 a:hover {{ color: #0066cc; }}
     .entry-meta {{ font-size: 0.78rem; color: #888; margin-bottom: 0.4rem; }}
     .entry-snippet {{ font-size: 0.88rem; color: #555; margin: 0; line-height: 1.5; }}
+    .notice {{ padding: 0.6rem 1rem; background: #fff4d6; border: 1px solid #e6c768; border-radius: 8px; font-size: 0.88rem; }}
+    .wall {{ display: grid; grid-template-columns: repeat(6, 1fr); gap: 13px 3px; margin-bottom: 2rem; padding: 22px 10px 10px; background: #d9dce1; border-radius: 8px; }}
+    .brick {{ position: relative; grid-column: span 2; display: flex; flex-direction: column; gap: 0.35rem; min-height: 118px; padding: 0.8rem 0.85rem; background: var(--c); color: #fff; text-decoration: none; border-radius: 3px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.28), inset 0 -4px 0 rgba(0,0,0,0.22), inset -2px 0 0 rgba(0,0,0,0.12); }}
+    .brick::before {{ content: ""; position: absolute; left: 0; right: 0; top: -9px; height: 9px; background: linear-gradient(rgba(255,255,255,0.3) 0 2px, transparent 2px) 0 0 / 100% 100%, var(--c); -webkit-mask: linear-gradient(90deg, transparent 9px, #000 9px 29px, transparent 29px) 0 0 / 38px 100% round no-repeat; mask: linear-gradient(90deg, transparent 9px, #000 9px 29px, transparent 29px) 0 0 / 38px 100% round no-repeat; }}
+    .brick:first-child {{ grid-column: span 4; }}
+    .brick:hover, .brick:focus-visible {{ filter: brightness(1.12); }}
+    .brick:focus-visible {{ outline: 3px solid #1a1a1a; outline-offset: 2px; }}
+    .brick-meta {{ font-size: 0.72rem; }}
+    .brick-title {{ font-size: 0.95rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }}
+    .brick:first-child .brick-title {{ font-size: 1.3rem; }}
+    .brick-why {{ font-size: 0.85rem; line-height: 1.4; }}
     footer {{ margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; color: #aaa; font-size: 0.8rem; text-align: center; }}
+    @media (max-width: 600px) {{
+      .brick, .brick:first-child {{ grid-column: 1 / -1; min-height: 0; }}
+    }}
     @media (max-width: 500px) {{
       .entry {{ flex-direction: column; }}
       .entry-img {{ width: 100%; height: 160px; }}
@@ -1050,6 +1093,8 @@ def generate_index_html(config, base_url):
 <body>
   <h1>Research Feeds</h1>
   <p class="subtitle">Deep research briefings powered by Claude</p>
+  {notice_html}
+  {wall_html}
   <div class="subscribe">
     <span class="label">Subscribe:</span> {subscribe_links}
     &middot; <a href="{base_url.rstrip("/")}/index.opml">OPML</a>
@@ -1105,8 +1150,9 @@ def generate_index_html(config, base_url):
     print(f"Generated index: {index_path}")
 
 
-# --- Source watching (no LLM) ---
+# --- Source watching ---
 
+PICKS_FAILED = "picks-failed"  # marker file in state_dir; the index page shows a notice while it exists
 STALE_DAYS = 30  # after a source's first run, ignore unseen items older than this
 
 
@@ -1117,16 +1163,18 @@ def _mark_seen(topic_id, state_dir, source_key, keys):
     save_state(state, state_dir / f"{topic_id}.json")
 
 
-def watch_source(topic, src, config, feeds_dir, state_dir, run_id=None, dry_run=False):
-    """Add one entry per item not seen before. Returns (added, errors)."""
+def find_new(topic, src, state_dir, found, dry_run=False):
+    """Return (items not seen before, errors) for one source. `found` holds items from earlier sources."""
     from sources import fill_from_page, read_source
 
     topic_id = topic["id"]
     source_key = " ".join(filter(None, [src["type"], src.get("url"), src.get("match")]))
     watched = load_state(topic_id, state_dir).get("watch", {})
-    seen = {key for keys in watched.values() for key in keys}
+    earlier = [i for i in found if i["topic"]["id"] == topic_id]
+    seen = {key for keys in watched.values() for key in keys} | {i["url"] for i in earlier}
     # The same paper or post can appear in two sources under different URLs
     seen_elsewhere = {key for name, keys in watched.items() if name != source_key for key in keys}
+    seen_elsewhere |= {i["title"].lower() for i in earlier}
     first_run = source_key not in watched
     backfill = topic.get("backfill_days", 14)
     max_age = backfill if first_run else max(backfill, STALE_DAYS)
@@ -1149,6 +1197,8 @@ def watch_source(topic, src, config, feeds_dir, state_dir, run_id=None, dry_run=
                     old.append(item)
                     continue
                 fill_from_page(item)
+                if item["title"].lower() in seen_elsewhere:
+                    continue
             (old if skip(item) else new).append(item)
         except (OSError, ValueError) as e:
             errors.append(f"{item['url']}: {e}")  # stays unseen, so the next run retries it
@@ -1156,43 +1206,74 @@ def watch_source(topic, src, config, feeds_dir, state_dir, run_id=None, dry_run=
     if not dry_run:
         # Record the backlog first, so an interrupted first run doesn't flood the next one
         _mark_seen(topic_id, state_dir, source_key, [i["url"] for i in old])
+    for item in new:
+        item.update(topic=topic, source=topic["name"], source_key=source_key)
+    return sorted(new, key=lambda i: str(i["date"] or "9999")), errors  # feeds store newest last
 
-    added = 0
-    for item in sorted(new, key=lambda i: str(i["date"] or "9999")):  # feeds store newest last
-        if item["title"].lower() in seen_elsewhere:
-            continue
-        title = f"[{item['label']}] {item['title']}" if item["label"] else item["title"]
-        added += 1
-        if dry_run:
-            print(f"  would add: {item['date'] or 'undated'}  {title}  {item['url']}")
-            continue
-        body = f"<p>{html.escape(item['summary'], quote=False)}</p>" if item["summary"] else ""
-        if item["date"]:
-            body += f"\n<p><em>Published {item['date']}</em></p>"
-        add_entry(topic_id, title, body, [item["url"]], feeds_dir, state_dir,
-                  get_target_feeds(config, topic_id), run_id=run_id, image_url=item["image"],
-                  emoji=topic.get("emoji"), guid=make_guid(topic_id, item["url"], ""),
-                  article_date=str(item["date"]) if item["date"] else None)
-        _mark_seen(topic_id, state_dir, source_key, [item["url"], item["title"].lower()])
-    return added, errors
+
+def add_item(item, config, feeds_dir, state_dir, run_id=None):
+    """Write a watched item to its topic's feeds."""
+    topic = item["topic"]
+    body = f"<p>{html.escape(item['summary'], quote=False)}</p>" if item["summary"] else ""
+    if item.get("why"):
+        body = f"<p><strong>Why it matters:</strong> {html.escape(item['why'], quote=False)}</p>\n{body}"
+    if item["date"]:
+        body += f"\n<p><em>Published {item['date']}</em></p>"
+    title = f"[{item['label']}] {item['title']}" if item["label"] else item["title"]
+    add_entry(topic["id"], title, body, [item["url"]], feeds_dir, state_dir,
+              get_target_feeds(config, topic["id"]), run_id=run_id, image_url=item["image"],
+              emoji=topic.get("emoji"), guid=make_guid(topic["id"], item["url"], ""),
+              article_date=str(item["date"]) if item["date"] else None)
 
 
 def watch(config, feeds_dir, state_dir, topic_id=None, run_id=None, dry_run=False):
-    """Check every topic that has `sources`. One failing source doesn't stop the others."""
-    failed = False
+    """Check every topic that has `sources`. One failing source doesn't stop the others.
+
+    With `settings.daily_picks`, Claude chooses the few items worth adding. If that fails,
+    nothing is added or marked seen, so the next run considers the same items again.
+    """
+    failed, found = False, []
     for topic in config.get("topics", []):
         if not topic.get("sources") or topic_id not in (None, topic["id"]):
             continue
         for src in topic["sources"]:
             name = f"{topic['id']} <- {src.get('url') or src['type']}"
             try:
-                added, errors = watch_source(topic, src, config, feeds_dir, state_dir, run_id, dry_run)
+                new, errors = find_new(topic, src, state_dir, found, dry_run)
             except Exception as e:
-                added, errors = 0, [f"{type(e).__name__}: {e}"]
-            print(f"{name}: {added} new")
+                new, errors = [], [f"{type(e).__name__}: {e}"]
+            found += new
+            print(f"{name}: {len(new)} new")
             for err in errors:
                 failed = True
                 print(f"  ERROR {err}", file=sys.stderr)
+
+    chosen = found
+    picks = config.get("settings", {}).get("daily_picks")
+    if picks and found:
+        from picks import pick
+        try:
+            chosen = pick(found, picks)[::-1]  # feeds store newest last, so the top pick ends up first
+        except RuntimeError as e:
+            if not dry_run:
+                (state_dir / PICKS_FAILED).touch()
+            print(f"  ERROR daily picks: {e}\n  {len(found)} items are waiting for the next run.", file=sys.stderr)
+            return False
+        print(f"daily picks: {len(chosen)} of {len(found)}")
+
+    if not dry_run:
+        (state_dir / PICKS_FAILED).unlink(missing_ok=True)
+    for item in chosen:
+        if dry_run:
+            print(f"  would add: {item['date'] or 'undated'}  [{item['label']}] {item['title']}  {item['url']}")
+        else:
+            add_item(item, config, feeds_dir, state_dir, run_id)
+            _mark_seen(item["topic"]["id"], state_dir, item["source_key"], [item["url"], item["title"].lower()])
+    if not dry_run:
+        added = {i["url"] for i in chosen}
+        for item in found:
+            if item["url"] not in added:
+                _mark_seen(item["topic"]["id"], state_dir, item["source_key"], [item["url"], item["title"].lower()])
     return not failed
 
 

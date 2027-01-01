@@ -119,7 +119,29 @@ def read_seed_papers(src):
                         authors=meta["Author"].split(","))
 
 
-READERS = {"feed": read_feed, "links": read_links, "bytedance-seed": read_seed_papers}
+def read_anthropic(src):
+    """Anthropic's News and Research pages, which embed their newest posts as JSON.
+
+    Unlike the sitemap, they include launches published outside /news and /research.
+    """
+    decoder = json.JSONDecoder()
+    for page in ("news", "research"):
+        chunks = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', fetch(f"https://www.anthropic.com/{page}"))
+        data = "".join(json.loads(c) for c in chunks)
+        posts = [p for m in re.finditer(r'"posts":(?=\[\{)', data) for p in decoder.raw_decode(data, m.end())[0]]
+        if not posts:
+            raise ValueError(f"Anthropic {page} page layout changed: no posts")
+        for p in posts:
+            path = p.get("linkedUrl") or f"/{page}/{p['slug']['current']}"
+            tags = [t["title"] for t in p.get("cardTeams") or []] + (p.get("newsCategories") or [])
+            tags = [t for t in tags if t != "announcements"] or ["announcements" if page == "news" else "research"]
+            # "$1a" is a pointer to text stored elsewhere in the page
+            text = next((t for t in (p.get("summary"), p.get("seoDescription")) if t and not t.startswith("$")), "")
+            yield _item(urljoin("https://www.anthropic.com/", path), p["title"], text, parse_date(p["publishedOn"]),
+                        tags[0].replace("-", " ").capitalize() if tags[0].islower() else tags[0])
+
+
+READERS = {"feed": read_feed, "links": read_links, "bytedance-seed": read_seed_papers, "anthropic": read_anthropic}
 
 
 def read_source(src):
