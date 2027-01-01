@@ -62,6 +62,11 @@ class WatchTest(unittest.TestCase):
         self.web["rss"] = rss(("New", "u3", 0), ("Late", "u4", 20), ("Old", "u2", 20), ("Ancient", "u5", 90))
         self.assertEqual(self.watch(src)[1], ["New", "Late", "New"])
 
+    def test_excluded_labels_are_skipped(self):
+        self.web["rss"] = rss(("Paper", "u1", 1), ("Ad", "u2", 1)).replace(
+            "<link>u1", "<category>Research</category><link>u1").replace("<link>u2", "<category>Product</category><link>u2")
+        self.assertEqual(self.watch({"type": "feed", "url": "rss", "exclude_labels": ["Product"]}), (True, ["[Research] Paper"]))
+
     def test_links_use_page_metadata_and_retry_failures(self):
         src = {"type": "links", "url": "https://x.com/", "match": r"/blog/", "label": "Blog"}
         self.web["https://x.com/"] = '<a href="/blog/a">a</a><a href="/about">about</a>'
