@@ -123,12 +123,14 @@ READERS = {"feed": read_feed, "links": read_links, "bytedance-seed": read_seed_p
 
 
 def read_source(src):
-    """Return all items a source currently lists, after the exclude_labels and sole_author filters."""
+    """Return all items a source currently lists, after the exclude and sole_author filters."""
     items = [i for i in READERS[src["type"]](src) if i["url"]]
     if not items:
         raise ValueError("source returned no items (layout or URL changed?)")
     if src.get("exclude_labels"):
         items = [i for i in items if i["label"] not in src["exclude_labels"]]
+    if src.get("exclude_urls"):
+        items = [i for i in items if not re.search(src["exclude_urls"], i["url"])]
     if src.get("sole_author"):
         items = [i for i in items if is_sole_author(i["authors"], src["sole_author"])]
     for i in items:

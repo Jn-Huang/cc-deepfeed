@@ -66,6 +66,8 @@ class WatchTest(unittest.TestCase):
         self.web["rss"] = rss(("Paper", "u1", 1), ("Ad", "u2", 1)).replace(
             "<link>u1", "<category>Research</category><link>u1").replace("<link>u2", "<category>Product</category><link>u2")
         self.assertEqual(self.watch({"type": "feed", "url": "rss", "exclude_labels": ["Product"]}), (True, ["[Research] Paper"]))
+        self.web["rss2"] = rss(("Post", "https://x.com/index/a", 1), ("Story", "https://x.com/customer-stories/b", 1))
+        self.assertEqual(self.watch({"type": "feed", "url": "rss2", "exclude_urls": "/customer-stories/"})[1][1:], ["Post"])
 
     def test_links_use_page_metadata_and_retry_failures(self):
         src = {"type": "links", "url": "https://x.com/", "match": r"/blog/", "label": "Blog"}

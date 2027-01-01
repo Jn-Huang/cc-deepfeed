@@ -96,6 +96,7 @@ topics:
 | `match` | for `links` | Regex a link must match. Title, summary and date come from the linked page's meta tags |
 | `label` | no | Shown as `[label]` before the title. Defaults to the RSS item's category |
 | `exclude_labels` | no | List of RSS categories to skip, e.g. `[Company, Product]` |
+| `exclude_urls` | no | Regex. Skip items whose link matches, e.g. `/customer-stories/` |
 | `sole_author` | no | Regex. Keep only papers with exactly one listed author that fully matches it, e.g. papers signed by a team instead of a list of people |
 
 `backfill_days` (topic field, default `14`) is how far back the first run goes. Later runs add anything not seen before, skipping items dated more than 30 days ago (or `backfill_days`, if longer). On the first run, links with no date are recorded but not added.
